@@ -172,11 +172,6 @@ public class NumberTriangle {
 
     line = br.readLine();
     while (line != null) {
-
-      // Remove this line when you are done; it is here so that the starter code
-      // prints the contents of the file when you run it.
-      System.out.println(line);
-
       String[] roots = line.split(" ");
 
       NumberTriangle[] next = new NumberTriangle[roots.length];

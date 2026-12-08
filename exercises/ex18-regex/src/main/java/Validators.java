@@ -23,7 +23,6 @@ public class Validators {
    */
   public static boolean isEmail(String input) {
     return Pattern.matches("[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}", input);
-    // TODO: return input.matches("...") with an appropriate pattern.
   }
 
   /**
